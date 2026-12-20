@@ -44,6 +44,19 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 
 **Nouvelle démonstration inspectable :** [secure static release gate](./examples/static-release-gate/README.md) · [11 tests](./examples/static-release-gate/test_stage.py) · [exécution 11/11 réussie le 9 novembre 2026](https://github.com/Kvnbbg/kvnbbg/actions/runs/42577220093). Ces tests prouvent le fonctionnement de l'exemple public, pas du SaaS privé.
 
+## Project index
+
+Start here to find a live product, a public case study, or a code example.
+
+| Project | What to open | Type |
+| --- | --- | --- |
+| TechAndStream | [Live site](https://techandstream.com) | Product |
+| Lecteur | [Live reader](https://techandstream.com/lecteur) · [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | Product and documentation |
+| StreamSprout | [Repository and setup guide](https://github.com/Kvnbbg/StreamSprout) | VALORANT roster and scouting application |
+| Static release gate | [Example and instructions](./examples/static-release-gate/README.md) | Engineering example |
+
+**Glossary:** a *showcase* documents a product without exposing its source. A *fork* is a GitHub copy of an upstream repository. An *archive* is a read-only repository, not a claim that the project no longer works.
+
 ## 🌟 Featured Projects
 
 ### Open Source & Community
