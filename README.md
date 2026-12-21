@@ -9,15 +9,18 @@
 <p align="center">
   <a href="https://www.kevinmarville.com/">Portfolio</a> •
   <a href="https://github.com/kvnbbg">GitHub</a> •
-  <a href="https://linkedin.com/in/marvillekevin">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/kevinmarville">LinkedIn</a> •
   <a href="https://techandstream.com">Techandstream</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Ready--to--Ship-UI%20%26%20Delivery-00c8ff?style=for-the-badge" alt="Ready to ship badge" />
-  <img src="https://img.shields.io/badge/DRY-Modular%20Systems-00ff9a?style=for-the-badge" alt="DRY badge" />
-  <img src="https://img.shields.io/badge/SMART-Impact%20Driven-8BE9FD?style=for-the-badge" alt="SMART badge" />
-</p>
+## Start with evidence
+
+| If you are… | Next step |
+| --- | --- |
+| Hiring for application support or full-stack | [Review the Task Brick PR and its test record](https://github.com/Kvnbbg/senior-architecture-task-brick/pull/1). Then inspect the [HTTP regression tests at the merged commit](https://github.com/Kvnbbg/senior-architecture-task-brick/blob/6ae4693a9011cc9000c48bda8163ca0c688b48c9/backend/tests/test_api.py). |
+| Evaluating a project for your business | [Open Lecteur](https://techandstream.com/lecteur) to see a working product, or [describe your project](https://www.kevinmarville.com/#devis). |
+| Contributing to a public project | [Report an accessibility or documentation issue in Lecteur Showcase](https://github.com/Kvnbbg/lecteur-showcase/issues) or [review the WordPress scanner's local triage guide](https://github.com/Kvnbbg/wp-malware-scanner#safe-usage-required). |
+| Reviewing deployment practices | [Inspect the public CI example and its test code](./examples/static-release-gate/README.md). It documents a specific example, not the status of private builds. |
 
 ## 👋 About
 
@@ -111,7 +114,7 @@ To avoid blank sections or broken visuals on GitHub/mobile, the README now:
   <a href="mailto:contact@techandstream.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=00c8ff&logoColor=white&labelColor=&style=for-the-badge" alt="Email" style="height: 35px;" />
   </a>
-  <a href="https://linkedin.com/in/marvillekevin" target="_blank">
+  <a href="https://www.linkedin.com/in/kevinmarville" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" alt="LinkedIn" style="height: 35px;" />
   </a>
 </div>
