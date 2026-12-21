@@ -4,6 +4,7 @@ A showcase explains a private project's purpose and points to evidence that can 
 
 | Project | Public case / code | Browser view |
 | --- | --- | --- |
+| Bookish | [Case study and code](bookish/README.md) | [Showcase](https://kvnbbg.github.io/kvnbbg/bookish/); no verified Oracle Cloud app URL |
 | Foodapp | [Case study and localization check](foodapp/README.md) | No verified public app URL |
 | Lecteur | [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | [Reader](https://techandstream.com/lecteur) |
 | La Bobine Beatmaker | [Case study](la-bobine/README.md) | [Application](https://kvnbbg-creations.io/) |
