@@ -11,6 +11,17 @@ node mission-control/preflight.mjs
 
 **Budget du contrôle :** trois requêtes simultanées maximum ; un seul nouvel essai après une erreur réseau ou HTTP 502/503/504 ; aucun achat ni appel de modèle.
 
+## Garder un briefing quand la liaison tombe
+
+Pendant que la liaison est disponible, enregistre le dernier relevé. Exécute ensuite le lecteur hors ligne avec Node, sans compte ni réseau :
+
+```bash
+node mission-control/preflight.mjs > releve.json
+node mission-control/offline-briefing.mjs releve.json
+```
+
+Le lecteur affiche l’heure du relevé et les prochaines vérifications pour les six modules. Il signale les instantanés vieux de 24 h ou plus et refuse les données incomplètes ou datées dans le futur. Il ne présente jamais une ancienne observation comme un voyant actuel. Tu peux aussi exporter sa sortie dans un fichier texte.
+
 ## Planifier une sortie logicielle
 
 Le [planificateur de Task Brick](https://github.com/Kvnbbg/senior-architecture-task-brick#plan-a-work-session-with-a-return-reserve) ordonne des tâches locales selon leurs dépendances, leur priorité et la réserve à préserver. C’est une API de simulation sans exécution. Le contrôle des pages et le calcul d’un plan ne sont pas des autorisations de lancer les opérations.
