@@ -2,6 +2,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9a,100:00c8ff&height=180&section=header&text=Kevin%20Josué%20Marville&fontSize=44&fontAlignY=38&desc=Kvnbbg%20%C2%B7%20Techandstream&descAlignY=60" alt="Header banner" />
 </p>
 
+[Project map](PROJECT_MAP.md): entry points, change boundaries, interactions and checks.
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=8BE9FD&center=true&vCenter=true&width=720&lines=Fullstack+Web+%26+Mobile+Engineer;Product+%2B+UX-minded+Builder;Open-source+Creator+%7C+Freelance+Partner;Architecture+%7C+UI%2FUX+%7C+Cloud+Delivery" alt="Typing animation" />
 </p>
