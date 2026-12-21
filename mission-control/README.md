@@ -11,6 +11,8 @@ node mission-control/preflight.mjs
 
 **Budget du contrôle :** trois requêtes simultanées maximum ; un seul nouvel essai après une erreur réseau ou HTTP 502/503/504 ; aucun achat ni appel de modèle.
 
+[Recherche appliquée Terre, océan et espace](recherche-terre-ocean-espace.md) : le problème réel, le lien scientifique et la prochaine vérification de chaque module.
+
 ## Garder un briefing quand la liaison tombe
 
 Pendant que la liaison est disponible, enregistre le dernier relevé. Exécute ensuite le lecteur hors ligne avec Node, sans compte ni réseau :
