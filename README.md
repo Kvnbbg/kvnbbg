@@ -47,6 +47,10 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 
 **Nouvelle démonstration inspectable :** [secure static release gate](./examples/static-release-gate/README.md) · [11 tests](./examples/static-release-gate/test_stage.py) · [exécution 11/11 réussie le 9 novembre 2026](https://github.com/Kvnbbg/kvnbbg/actions/runs/42577220093). Ces tests prouvent le fonctionnement de l'exemple public, pas du SaaS privé.
 
+## Contribute
+
+[Pick a first task](https://kvnbbg.github.io/kvnbbg/contribute/) · [Contribution guide for humans and agents](./CONTRIBUTING.md).
+
 ## Project index
 
 [Open the showcase website](https://kvnbbg.github.io/kvnbbg/) · [Showcase code and index](./showcases/README.md). Application links are listed separately.
