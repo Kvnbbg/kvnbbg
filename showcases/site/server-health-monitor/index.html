@@ -14,6 +14,13 @@
 <p>Quand une machine ralentit, une personne d’astreinte doit d’abord savoir si elle dispose d’une vraie mesure, plutôt que d’interpréter un zéro comme un signe que tout va bien.</p>
 <h2>Ce que fait l’outil</h2>
 <p>Ce programme en C lit les compteurs CPU et RAM de Linux sur le poste, sans installer d’agent distant ni transmettre de télémétrie. Deux relevés CPU comparables sont nécessaires pour décrire un intervalle. Cet outil observe les ressources système ; il ne valide pas qu’une application, sa base de données ou son réseau répond.</p>
+<h2>Du dépannage au banc embarqué</h2>
+<details><summary>Poste lent : utilisation ou attente ?</summary>
+<p>Commence par les compteurs CPU et RAM. Si le noyau expose <a href="https://docs.kernel.org/accounting/psi.html">PSI</a>, une vue optionnelle peut présenter séparément les attentes CPU, mémoire et entrées/sorties. Ces pourcentages décrivent des attentes de tâches, pas la consommation de ressources ni une panne confirmée.</p>
+</details>
+<details><summary>Avant un usage en mer ou en orbite</summary>
+<p>Vérifier sur le banc que le noyau de la cible expose les trois fichiers attendus, mesurer le coût de la collecte et simuler l’absence d’un compteur. Un compteur absent doit rester « indisponible ». Ni essai en mer ni qualification de vol annoncés.</p>
+</details>
 <h2>Accès et limites</h2>
 <p><strong>Vitrine publique. Code privé, outil local.</strong> Cette page ne collecte ni n’affiche de données de serveur en direct. Elle ne permet pas de lancer une mesure.</p>
 <p><a href="https://docs.kernel.org/filesystems/proc.html">Documentation Linux sur /proc</a></p>
