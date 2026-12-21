@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-21T01:33:11.492Z",
+  "scope": "Public documentation only; not application uptime, tests, or authorization to deploy",
+  "readings": [
+    {
+      "repo": "kvnbbg",
+      "label": "Portfolio",
+      "state": "GO",
+      "detail": "Mission brief and scope boundary verified",
+      "page": "https://raw.githubusercontent.com/Kvnbbg/kvnbbg/main/PROJECT_MAP.md",
+      "next": "Vérifier que le catalogue conduit aux preuves et aux projets."
+    },
+    {
+      "repo": "lecteur-showcase",
+      "label": "Lecteur Showcase",
+      "state": "GO",
+      "detail": "Mission brief and scope boundary verified",
+      "page": "https://raw.githubusercontent.com/Kvnbbg/lecteur-showcase/main/PROJECT_MAP.md",
+      "next": "Reporter si le changement de taille du texte garde la même phrase sur mobile."
+    },
+    {
+      "repo": "StreamSprout",
+      "label": "StreamSprout",
+      "state": "GO",
+      "detail": "Mission brief and scope boundary verified",
+      "page": "https://raw.githubusercontent.com/Kvnbbg/StreamSprout/main/PROJECT_MAP.md",
+      "next": "Observer et documenter le résultat réel du contrôle de démarrage local."
+    },
+    {
+      "repo": "senior-architecture-task-brick",
+      "label": "Task Brick",
+      "state": "GO",
+      "detail": "Mission brief and scope boundary verified",
+      "page": "https://raw.githubusercontent.com/Kvnbbg/senior-architecture-task-brick/main/PROJECT_MAP.md",
+      "next": "Vérifier le filtre de statut via un test HTTP sur le stockage isolé."
+    },
+    {
+      "repo": "Vision-Week-Virtual-Exploration",
+      "label": "Vision Week",
+      "state": "GO",
+      "detail": "Mission brief and scope boundary verified",
+      "page": "https://raw.githubusercontent.com/Kvnbbg/Vision-Week-Virtual-Exploration/main/PROJECT_MAP.md",
+      "next": "Rejouer le démarrage local et noter la première étape non reproductible."
+    },
+    {
+      "repo": "wp-malware-scanner",
+      "label": "Scanner WordPress",
+      "state": "GO",
+      "detail": "Mission brief and scope boundary verified",
+      "page": "https://raw.githubusercontent.com/Kvnbbg/wp-malware-scanner/main/PROJECT_MAP.md",
+      "next": "Vérifier que la page publique explique le diagnostic local sans afficher de faux résultats."
+    }
+  ]
+}

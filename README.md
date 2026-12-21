@@ -55,6 +55,8 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 
 ## Project index
 
+[Mission control: public preflight, checks and next actions](./mission-control/README.md).
+
 [Open the showcase website](https://kvnbbg.github.io/kvnbbg/) · [Showcase code and index](./showcases/README.md). Application links are listed separately.
 
 - [Original repositories](https://github.com/Kvnbbg?tab=repositories&type=source) · [Forks](https://github.com/Kvnbbg?tab=repositories&type=fork) · [All visible repositories](https://github.com/Kvnbbg?tab=repositories). GitHub maintains these lists as repositories change.

@@ -28,6 +28,10 @@ No server or credentials for the catalogue. Check the modified route, mobile-fri
 
 Report the observation, unit and window; for an actual budget, use `remaining = approved limit − measured usage`. If either value is unknown, the remainder is unknown. A game resource follows its documented rules, not the compute or money budget.
 
+## Contrôle de mission
+
+Le [journal de contrôle](mission-control/README.md) fait la différence entre la disponibilité d’une carte et la disponibilité d’une application. Relancer le script ne publie rien et ne change aucun dépôt.
+
 ## Before handing back a change
 
 State the affected paths, one useful outcome, the command or manual check actually run, and the remaining uncertainty. Choose the smallest repeatable check before running a full stack. For any resource you touch, define its unit, what can change it, its bounds, and the zero or error case. Do not silently turn a quota, game balance or activity count into money.
