@@ -8,6 +8,7 @@ A showcase explains a private project's purpose and points to evidence that can 
 | WP Malware Scanner | [Public source](https://github.com/Kvnbbg/wp-malware-scanner) | [Read-only triage guide](https://kvnbbg.github.io/kvnbbg/wp-malware-scanner/) |
 | Foodapp | [Case study and localization check](foodapp/README.md) | No verified public app URL |
 | Lecteur | [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | [Reader](https://techandstream.com/lecteur) |
+| Laura | [Interactive showcase](https://techandstream.com/codex#laura) | Web showcase in the TechAndStream Codex; CLI source is private |
 | La Bobine Beatmaker | [Case study](la-bobine/README.md) | [Application](https://kvnbbg-creations.io/) |
 | Train Adventures | [Case study](train-adventures/README.md) | [Application](https://www.kvnbbg.fr/) |
 | Server Health Monitor | [Public case](https://kvnbbg.github.io/kvnbbg/server-health-monitor/) | Static case; the Linux tool runs locally and source is private |
