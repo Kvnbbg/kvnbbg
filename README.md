@@ -73,6 +73,7 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 | La Bobine Beatmaker | [Open the app](https://kvnbbg-creations.io/) | Browser-based music creation |
 | StreamSprout | [Repository and setup guide](https://github.com/Kvnbbg/StreamSprout) | VALORANT roster and scouting application |
 | Static release gate | [Example and instructions](./examples/static-release-gate/README.md) | Small CI/CD example with documented checks |
+| Observations côtières NOAA | [Vue interactive](https://kvnbbg.github.io/kvnbbg/observations-cotieres/) · [Code et méthode](./showcases/observations-cotieres/README.md) | Archive réelle de mesures, provenance et export CSV |
 | Server Health Monitor | [Public showcase](https://kvnbbg.github.io/kvnbbg/server-health-monitor/) | Local C CLI for Linux CPU/RAM; source is private |
 | UbuntuBoost | [Linux support case](#ubuntuboost-linux-support) | Read-only triage for USB detection and Ubuntu boot issues; source is private |
 | Awesome Selfhosted | [Fork](https://github.com/Kvnbbg/awesome-selfhosted) · [Upstream](https://github.com/awesome-selfhosted/awesome-selfhosted) | Reference fork; project maintained upstream |

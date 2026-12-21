@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observations côtières NOAA : température de l’eau | Kvnbbg</title>
+<meta name="description" content="Explorez, vérifiez et exportez les mesures horodatées en UTC de la température de l’eau à La Jolla, archivées par la NOAA.">
+<link rel="canonical" href="https://kvnbbg.github.io/kvnbbg/observations-cotieres/">
+<meta property="og:type" content="website"><meta property="og:title" content="Observations côtières NOAA : température de l’eau">
+<meta property="og:url" content="https://kvnbbg.github.io/kvnbbg/observations-cotieres/">
+<style>
+:root{color-scheme:light dark;font:100%/1.6 system-ui,sans-serif}
+body{margin:0 auto;max-width:56rem;padding:clamp(1rem,4vw,2.5rem)}
+h1,h2{line-height:1.2} a:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.controls{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:center;margin-block:1rem}
+select{font:inherit;padding:.45rem}.panel{border:1px solid currentColor;border-radius:.7rem;padding:clamp(.65rem,3vw,1.3rem)}
+svg{width:100%;height:auto;display:block}.series{stroke:#007b8d;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.sample{fill:#007b8d}
+@media (prefers-color-scheme:dark){.series{stroke:#73dfed}.sample{fill:#73dfed}}
+table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:.35rem .5rem;border-bottom:1px solid currentColor}
+summary{cursor:pointer} figcaption{font-size:.92rem} figure{margin:0} [hidden]{display:none!important}
+</style></head>
+<body><main>
+<nav aria-label="Catalogue"><a href="../">Toutes les vitrines</a></nav>
+<h1>Température de l’eau à La Jolla</h1>
+<p>Avant de comparer deux relevés, vérifie qu’ils couvrent la même période et que des données manquantes ne sont pas dessinées comme des mesures.</p>
+<p><strong>Relevé historique NOAA, pas un flux direct.</strong> Station 9410230, Californie. Température de l’eau en °C, pas un indicateur de pollution ni un avis de baignade.</p>
+<div class="controls">
+<label for="day">Date UTC</label><select id="day" disabled></select>
+<a id="source" hidden>Consulter la réponse source NOAA</a>
+<a id="export" hidden>Télécharger le CSV</a>
+</div>
+<p id="status" role="status">Chargement du relevé NOAA archivé…</p>
+<div id="observation" class="panel" hidden>
+<figure><svg id="chart" viewBox="0 0 640 220" role="img" aria-labelledby="graph-title"><title id="graph-title">Température de l’eau sur la journée choisie</title><g id="grid"></g><g id="series"></g></svg>
+<figcaption>Temps en UTC. Les points absents ou marqués par la NOAA ne sont pas interpolés. L’échelle verticale est commune aux jours archivés.</figcaption></figure>
+<details><summary>Lire les relevés et leurs indicateurs NOAA</summary>
+<table><thead><tr><th scope="col">Heure UTC</th><th scope="col">Température (°C)</th><th scope="col">Indicateurs</th></tr></thead><tbody id="rows"></tbody></table>
+</details></div>
+<p><a href="https://api.tidesandcurrents.noaa.gov/api/dev/">API NOAA CO-OPS</a> · <a href="./noaa.json">Archive JSON et requêtes sources</a></p>
+<noscript>Le graphique et le filtre demandent JavaScript. L’archive JSON reste téléchargeable.</noscript>
+</main><script type="module" src="./view.mjs"></script></body></html>
