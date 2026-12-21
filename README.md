@@ -66,6 +66,7 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 | --- | --- | --- |
 | TechAndStream | [Live site](https://techandstream.com) | Web tools for learning and building |
 | Bookish | [Public showcase](https://kvnbbg.github.io/kvnbbg/bookish/) · [Code](https://github.com/Kvnbbg/bookish-octo-invention) | Java / Spring Boot; Oracle Cloud application URL not verified |
+| WP Malware Scanner | [Read-only triage guide](https://kvnbbg.github.io/kvnbbg/wp-malware-scanner/) · [Code](https://github.com/Kvnbbg/wp-malware-scanner) | Local PHP tool; the website does not scan |
 | Foodapp | [Case study and public code](./showcases/foodapp/README.md) | Flutter / PHP; no verified public application URL yet |
 | Lecteur | [Live reader](https://techandstream.com/lecteur) · [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | Reading and listening; the showcase is documentation only |
 | Train Adventures | [Play](https://www.kvnbbg.fr/) | Browser games and learning activities |
