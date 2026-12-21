@@ -47,7 +47,7 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 ## Project index
 
 - [Original repositories](https://github.com/Kvnbbg?tab=repositories&type=source) · [Forks](https://github.com/Kvnbbg?tab=repositories&type=fork) · [All visible repositories](https://github.com/Kvnbbg?tab=repositories). GitHub maintains these lists as repositories change.
-- [Open contributions to other projects](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Aopen+author%3AKvnbbg+-user%3AKvnbbg) · [Public contribution history](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AKvnbbg+-user%3AKvnbbg). An open PR is not a merged contribution or a formal partnership.
+- [Open contributions to other projects](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Apublic+is%3Aopen+author%3AKvnbbg+-user%3AKvnbbg) · [Public contribution history](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Apublic+author%3AKvnbbg+-user%3AKvnbbg). An open PR is not a merged contribution or a formal partnership.
 
 | Project | Start here | What you will find |
 | --- | --- | --- |
