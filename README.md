@@ -46,16 +46,26 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 
 ## Project index
 
-Start here to find a live product, a public case study, or a code example.
+- [Original repositories](https://github.com/Kvnbbg?tab=repositories&type=source) · [Forks](https://github.com/Kvnbbg?tab=repositories&type=fork) · [All visible repositories](https://github.com/Kvnbbg?tab=repositories). GitHub maintains these lists as repositories change.
+- [Open contributions to other projects](https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Aopen+author%3AKvnbbg+-user%3AKvnbbg) · [Public contribution history](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AKvnbbg+-user%3AKvnbbg). An open PR is not a merged contribution or a formal partnership.
 
-| Project | What to open | Type |
+| Project | Start here | What you will find |
 | --- | --- | --- |
-| TechAndStream | [Live site](https://techandstream.com) | Product |
-| Lecteur | [Live reader](https://techandstream.com/lecteur) · [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | Product and documentation |
+| TechAndStream | [Live site](https://techandstream.com) | Web tools for learning and building |
+| Lecteur | [Live reader](https://techandstream.com/lecteur) · [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | Reading and listening; the showcase is documentation only |
+| Train Adventures | [Play](https://www.kvnbbg.fr/) | Browser games and learning activities |
+| La Bobine Beatmaker | [Open the app](https://kvnbbg-creations.io/) | Browser-based music creation |
 | StreamSprout | [Repository and setup guide](https://github.com/Kvnbbg/StreamSprout) | VALORANT roster and scouting application |
-| Static release gate | [Example and instructions](./examples/static-release-gate/README.md) | Engineering example |
+| Static release gate | [Example and instructions](./examples/static-release-gate/README.md) | Small CI/CD example with documented checks |
+| Awesome Selfhosted | [Fork](https://github.com/Kvnbbg/awesome-selfhosted) · [Upstream](https://github.com/awesome-selfhosted/awesome-selfhosted) | Reference fork; project maintained upstream |
 
-**Glossary:** a *showcase* documents a product without exposing its source. A *fork* is a GitHub copy of an upstream repository. An *archive* is a read-only repository, not a claim that the project no longer works.
+### Roadmap
+
+1. **Make projects easier to try.** Keep the quick start, demo link and verification status current in the README of each maintained project.
+2. **Triage forks by purpose.** Compare with upstream before syncing. Keep local changes, and review workflow or deployment changes separately.
+3. **Follow through on contributions.** Use public PRs and issues to track requests for review, upstream decisions and follow-up work. Keep historical work separate from current collaborations.
+
+**Glossary:** a *showcase* documents a product without exposing its source. A *fork* is a GitHub copy of an *upstream* repository, its parent project. An *archive* is a read-only repository, not a claim that the project no longer works.
 
 ## 🌟 Featured Projects
 
