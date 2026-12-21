@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://kvnbbg.github.io/PersonalPortfolio/">Portfolio</a> •
+  <a href="https://www.kevinmarville.com/">Portfolio</a> •
   <a href="https://github.com/kvnbbg">GitHub</a> •
   <a href="https://linkedin.com/in/marvillekevin">LinkedIn</a> •
   <a href="https://techandstream.com">Techandstream</a>
@@ -57,7 +57,14 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 | La Bobine Beatmaker | [Open the app](https://kvnbbg-creations.io/) | Browser-based music creation |
 | StreamSprout | [Repository and setup guide](https://github.com/Kvnbbg/StreamSprout) | VALORANT roster and scouting application |
 | Static release gate | [Example and instructions](./examples/static-release-gate/README.md) | Small CI/CD example with documented checks |
+| UbuntuBoost | [Linux support case](#ubuntuboost-linux-support) | Read-only triage for USB detection and Ubuntu boot issues; source is private |
 | Awesome Selfhosted | [Fork](https://github.com/Kvnbbg/awesome-selfhosted) · [Upstream](https://github.com/awesome-selfhosted/awesome-selfhosted) | Reference fork; project maintained upstream |
+
+### UbuntuBoost: Linux support
+
+A support case starts with a simple distinction: **does Ubuntu see the device over USB, or is the device itself unable to boot?** The diagnostic compares USB enumeration before and after reconnecting and records what changed. It never writes to the device. USB detection alone cannot establish that the internal storage, firmware or operating system works.
+
+For an Ubuntu machine that freezes while booting, the separate troubleshooting path checks memory and swap before any system changes. UbuntuBoost is private; this case note explains the method without exposing source code or customer data.
 
 ### Roadmap
 
@@ -71,7 +78,7 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 
 ### Open Source & Community
 - **[Kvnbbg GitHub](https://github.com/kvnbbg)** — templates, experiments, and dev tooling.
-- **[Portfolio](https://kvnbbg.github.io/PersonalPortfolio/)** — personal showcase and case studies.
+- **[Portfolio](https://www.kevinmarville.com/)** — personal showcase and case studies.
 
 ### Commercial / Freelance (Techandstream)
 - **[Techandstream](https://techandstream.com)** — product engineering, creative media, and content-driven platforms.
