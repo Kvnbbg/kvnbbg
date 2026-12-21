@@ -28,3 +28,10 @@ Chaque capacité a un seul projet responsable. Les autres peuvent citer ses rés
 - **Contrôle de mission · retrouver la preuve du bon outil.** L’index rend les résultats et leurs limites repérables en un endroit. Il ne devient ni lecteur, ni scanner, ni tableau de capteurs.
 
 La publication d’une observation, son transfert sur une liaison intermittente et une décision d’intervention sont trois opérations distinctes. Les références du fichier orientent les expériences ; elles ne rendent aucune intégration existante certifiée ni ne justifient un doublon de fonctionnalité.
+
+## Deux vérifications de terrain complémentaires
+
+- **[Server Health Monitor](https://kvnbbg.github.io/kvnbbg/server-health-monitor/) :** sur un poste lent, associer la consommation instantanée à un indicateur d’attente des tâches. Le format [PSI du noyau Linux](https://docs.kernel.org/accounting/psi.html) donne un pourcentage sur une fenêtre connue. Pour un équipement embarqué, mesurer aussi le coût de la collecte et vérifier ce qui se passe quand le noyau n’expose pas le signal. Ne jamais supposer que la propriété tient pour un parc entier.
+- **[UbuntuBoost](https://kvnbbg.github.io/kvnbbg/ubuntuboost/) :** transmettre un état avant/après entre deux techniciens sans divulguer d’identifiants. Le même protocole peut être évalué hors connexion sur un banc au sol ou à quai. Ni commande à distance, ni diagnostic de panne à partir d’une seule valeur.
+
+Le premier outil observe des mesures répétées sur une machine. Le second permet de transmettre et comparer des observations déjà disponibles. Le catalogue explique les deux sans tenir lieu de télémétrie.
