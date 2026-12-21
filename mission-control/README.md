@@ -11,6 +11,10 @@ node mission-control/preflight.mjs
 
 **Budget du contrôle :** trois requêtes simultanées maximum ; un seul nouvel essai après une erreur réseau ou HTTP 502/503/504 ; aucun achat ni appel de modèle.
 
+## Planifier une sortie logicielle
+
+Le [planificateur de Task Brick](https://github.com/Kvnbbg/senior-architecture-task-brick#plan-a-work-session-with-a-return-reserve) ordonne des tâches locales selon leurs dépendances, leur priorité et la réserve à préserver. C’est une API de simulation sans exécution. Le contrôle des pages et le calcul d’un plan ne sont pas des autorisations de lancer les opérations.
+
 ## Dernière lecture enregistrée
 
 UTC : `2026-12-21T01:33:11.492Z`. [Mesures brutes](preflight-2026-12-21.json). Les quatre tests Node du script ont passé le même jour. Les résultats ci-dessous sont un instantané, pas des voyants en direct.
