@@ -69,6 +69,7 @@ Une étude de cas factuelle sur les contrôles d'accès SaaS, l'intégration Str
 | WP Malware Scanner | [Read-only triage guide](https://kvnbbg.github.io/kvnbbg/wp-malware-scanner/) · [Code](https://github.com/Kvnbbg/wp-malware-scanner) | Local PHP tool; the website does not scan |
 | Foodapp | [Case study and public code](./showcases/foodapp/README.md) | Flutter / PHP; no verified public application URL yet |
 | Lecteur | [Live reader](https://techandstream.com/lecteur) · [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | Reading and listening; the showcase is documentation only |
+| Laura | [Interactive showcase](https://techandstream.com/codex#laura) | Browser showcase of the Laura CLI; original source is private |
 | Train Adventures | [Play](https://www.kvnbbg.fr/) | Browser games and learning activities |
 | La Bobine Beatmaker | [Open the app](https://kvnbbg-creations.io/) | Browser-based music creation |
 | StreamSprout | [Repository and setup guide](https://github.com/Kvnbbg/StreamSprout) | VALORANT roster and scouting application |
