@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server Health Monitor: diagnostic CPU et RAM sous Linux | Kvnbbg</title>
+<meta name="description" content="Vitrine d’un outil local en C pour distinguer une machine au repos d’une mesure CPU indisponible. Aucun tableau de bord en direct.">
+<link rel="canonical" href="https://kvnbbg.github.io/kvnbbg/server-health-monitor/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kvnbbg.github.io/kvnbbg/server-health-monitor/">
+<meta property="og:title" content="Server Health Monitor: diagnostic CPU et RAM sous Linux | Kvnbbg">
+<meta property="og:description" content="Vitrine d’un outil local en C pour distinguer une machine au repos d’une mesure CPU indisponible. Aucun tableau de bord en direct.">
+<style>:root{color-scheme:light dark;font:100%/1.6 system-ui,sans-serif}main{max-width:65rem;margin:auto;padding:2rem 1rem}a:focus-visible{outline:2px solid currentColor;outline-offset:3px}h1,h2{line-height:1.2}.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.cards li{border:1px solid currentColor;border-radius:.6rem;padding:1rem}.nav a{margin-right:1rem}</style></head>
+<body><main>
+<nav aria-label="Catalogue"><a href="../">Toutes les vitrines</a></nav>
+<h1>Server Health Monitor</h1>
+<p>Quand une machine ralentit, une personne d’astreinte doit d’abord savoir si elle dispose d’une vraie mesure, plutôt que d’interpréter un zéro comme un signe que tout va bien.</p>
+<h2>Ce que fait l’outil</h2>
+<p>Ce programme en C lit les compteurs CPU et RAM de Linux sur le poste, sans installer d’agent distant ni transmettre de télémétrie. Deux relevés CPU comparables sont nécessaires pour décrire un intervalle. Cet outil observe les ressources système ; il ne valide pas qu’une application, sa base de données ou son réseau répond.</p>
+<h2>Accès et limites</h2>
+<p><strong>Vitrine publique. Code privé, outil local.</strong> Cette page ne collecte ni n’affiche de données de serveur en direct. Elle ne permet pas de lancer une mesure.</p>
+<p><a href="https://docs.kernel.org/filesystems/proc.html">Documentation Linux sur /proc</a></p>
+</main></body></html>

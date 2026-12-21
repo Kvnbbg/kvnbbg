@@ -10,6 +10,7 @@ A showcase explains a private project's purpose and points to evidence that can 
 | Lecteur | [Public showcase](https://github.com/Kvnbbg/lecteur-showcase) | [Reader](https://techandstream.com/lecteur) |
 | La Bobine Beatmaker | [Case study](la-bobine/README.md) | [Application](https://kvnbbg-creations.io/) |
 | Train Adventures | [Case study](train-adventures/README.md) | [Application](https://www.kvnbbg.fr/) |
+| Server Health Monitor | [Public case](https://kvnbbg.github.io/kvnbbg/server-health-monitor/) | Static case; the Linux tool runs locally and source is private |
 | UbuntuBoost | [Linux support case](../README.md#ubuntuboost-linux-support) | Local Ubuntu tool, not a hosted app |
 
 A code link must point to public source or a clearly identified public companion tool. A browser link is not proof that every feature, account flow, or deployment passed acceptance. Keep private repository links and client data out of this index.
