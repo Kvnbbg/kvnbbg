@@ -1,19 +1,18 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9a,100:00c8ff&height=180&section=header&text=Kevin%20Josué%20Marville&fontSize=44&fontAlignY=38&desc=Kvnbbg%20%C2%B7%20Techandstream&descAlignY=60" alt="Header banner" />
-</p>
+# Kevin Marville — Kvnbbg
 
-[Project map](PROJECT_MAP.md): entry points, change boundaries, interactions and checks.
+**Développeur full-stack & support applicatif — TechAndStream, Lyon (France)**
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=8BE9FD&center=true&vCenter=true&width=720&lines=Fullstack+Web+%26+Mobile+Engineer;Product+%2B+UX-minded+Builder;Open-source+Creator+%7C+Freelance+Partner;Architecture+%7C+UI%2FUX+%7C+Cloud+Delivery" alt="Typing animation" />
-</p>
+> Réparer. Expliquer. Encourager.
+
+Application support (N1/N2) and full-stack development: incident diagnosis, SQL, Python/FastAPI, React and Linux. Independent under **TechAndStream** since November 2025.
 
 <p align="center">
-  <a href="https://www.kevinmarville.com/">Portfolio</a> •
-  <a href="https://github.com/kvnbbg">GitHub</a> •
+  <a href="https://kevinmarville.com">Recrutement — kevinmarville.com</a> •
+  <a href="https://techandstream.com">TechAndStream</a> •
   <a href="https://www.linkedin.com/in/kevinmarville">LinkedIn</a> •
-  <a href="https://techandstream.com">Techandstream</a>
+  <a href="https://github.com/Kvnbbg">GitHub</a>
 </p>
+
 
 ## Start with evidence
 
@@ -26,20 +25,23 @@
 
 ## 👋 About
 
-I’m **Kevin Josué Marville**, also known as **Kvnbbg** in the open-source world, and **Techandstream** for commercial and freelance work. I design, build, and ship end-to-end digital products: reliable architectures, elegant UI/UX, and smooth cloud delivery — always with a **DRY, SMART, ready-to-ship** mindset.
+I'm **Kevin Marville** (**Kvnbbg** on GitHub), a full-stack developer and application-support specialist based in Lyon, working independently under **TechAndStream**.
 
-**Why teams work with me**
-- **Product clarity**: from idea to actionable roadmap and execution.
-- **Engineering depth**: frontend, backend, mobile, DevOps, and cloud.
-- **Design sensibility**: UX-first workflows, clean UI, and fast feedback loops.
-- **Delivery focus**: scalable systems with production-grade polish.
+My record, plainly: a *Développeur Web et Web Mobile* diploma (RNCP level 5), practical **SQL** and **Python**, eight years in the French Army (logistics and coordination), and experience in home-care accompaniment. Today I focus on:
+
+- **Application support N1/N2** — incident diagnosis, user assistance, knowledge bases
+- **Backend** — Python / FastAPI, SQL, REST APIs
+- **Frontend** — React, TypeScript
+- **Systems** — Linux, Git, GitHub Actions
+
+Honest limits, stated up front: no GLPI in production, and GitLab CI / Ansible are upskilling areas, not production claims.
 
 ## 🚀 What I build
 
-- **Web & Mobile Apps** (React, Vue, Flutter, Kotlin, Node.js)
-- **Product Platforms** (Dashboards, SaaS, marketplaces, content systems)
-- **3D/Interactive Experiences** (Three.js, motion design, immersive UI)
-- **Cloud Delivery** (Docker, Kubernetes, AWS, CI/CD)
+- **Support & learning tools** — the TechAndStream Reader (Lecteur) and study tools, presented publicly only as sanitised showcases
+- **Web applications** — React frontends backed by Python/FastAPI and SQL
+- **Linux utilities** — UbuntuBoost, a private Ubuntu optimisation toolkit (showcase only)
+- **Open-source contributions** — issues, reviews and small fixes in other people's projects (see stats below)
 
 ## 🧪 Engineering Proof of Work
 
@@ -135,12 +137,34 @@ To avoid blank sections or broken visuals on GitHub/mobile, the README now:
   </a>
 </div>
 
-## 📊 GitHub Snapshot
+## 📊 GitHub en chiffres — stats vérifiées (24 décembre 2026)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kvnbbg&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kvnbbg&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Top languages" />
-</p>
+Chiffres extraits de ce compte via l'API GitHub le 24/12/2026 (recherche de commits, PRs et issues) — pas d'estimations.
+
+**Activité par année (commits dont je suis l'auteur)**
+
+| Année | Commits |
+| --- | ---: |
+| 2022 (compte créé le 24/10/2022) | 2 |
+| 2023 | 143 |
+| 2024 | 1 095 |
+| 2025 | 1 291 |
+| 2026 | 13 211 |
+| **Total** | **15 742** |
+
+**Focus 2026**
+
+- 13 211 commits · 89 dépôts mis à jour en 2026 (sur 102 indexés par la recherche GitHub ; le profil affiche 425 dépôts publics)
+- Pull requests : 2 890 ouvertes, 2 821 mergées, 0 ouverte au 24/12/2026
+- Issues : 76 ouvertes par moi en 2026 (50 ouvertes, 26 fermées)
+
+**Collaboration**
+
+- 23 pull requests relues (reviews) au total
+- Contributions chez d'autres : 3 PRs ouvertes (CopilotKit/OpenBot, flowblade, laylacodes/todo-app — fermées, non mergées à ce jour), 4 issues ouvertes dont [php2shell-research #1](https://github.com/TheCyberGeek/php2shell-research/issues/1) (plan défensif, en discussion), 5 issues commentées dans des dépôts tiers
+
+**Langages principaux** (langage principal des dépôts indexés) : HTML, Python, TypeScript, JavaScript, puis PHP, Java, Dart, CSS, Rust.
+**Dépôt public le plus étoilé** : [wp-malware-scanner](https://github.com/Kvnbbg/wp-malware-scanner) (PHP, 6 étoiles).
 
 <p align="center">
   <img src="./devcard.svg" alt="Kevin's Dev Card" width="320" />
@@ -154,7 +178,7 @@ To avoid blank sections or broken visuals on GitHub/mobile, the README now:
   - Frontend: React, Vue, TypeScript
   - Backend: Node.js, Python, PHP
   - Mobile: Flutter, Kotlin
-  - Infra: Docker, Kubernetes, AWS
+  - Infra: Linux, Docker, GitHub Actions
 </details>
 
 <div align="center">
